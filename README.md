@@ -13,7 +13,7 @@ It enables real-time inventory tracking, demand forecasting, intelligent reorder
 
 ## 🚀 Core Capabilities
 
-### 👤 Consumer Experience
+### 👤 Consumer Experiencesssssssssssss
 - Real-time product availability tracking
 - Intent-based shopping (natural language input → structured product suggestions)
 - Smart product recommendations
