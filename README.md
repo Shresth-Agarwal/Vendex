@@ -1,4 +1,4 @@
-# Vendex – AI-Powered B2B Supply Chain Platform
+# Vendex – AI-Powered B2B Supply Chain Platformacsacacas
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
